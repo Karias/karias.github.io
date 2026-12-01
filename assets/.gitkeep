@@ -1,0 +1,22 @@
+<!--
+  Portfolio Assets Directory (./assets/)
+
+  Static assets referenced via relative paths in index.html and content.js:
+
+  1. Resume PDF:
+     - ./assets/Resume_KariasKohJingWei_2026_v4.pdf
+
+  2. Public 3D Project Thumbnails & Modal Galleries (16:9 widescreen, .webp format):
+     - ./assets/cafe-springfield.webp
+     - ./assets/cafe-springfield-2.webp
+     - ./assets/cafe-springfield-3.webp
+     - ./assets/cafe-springfield-4.webp
+     - ./assets/cafe-springfield-5.webp
+     - ./assets/sol-station.webp
+     - ./assets/sol-station-2.webp
+     - ./assets/sol-station-3.webp
+     - ./assets/sol-station-4.webp
+
+  3. Optional Future R&D / Shader Demo Thumbnails:
+     - ./assets/rd-shader-demo.webp (referenced by the commented-out template in content.js)
+-->
